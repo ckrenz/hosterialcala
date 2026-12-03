@@ -22,5 +22,6 @@
       "destination": "https://hosterialcala.vercel.app/:path*",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "npx --yes --package=sharp-cli@5.2.0 sharp -i imagenes/hero-alcala.png -o imagenes/hero-alcala.webp -f webp -q 82 && npx --yes --package=sharp-cli@5.2.0 sharp -i imagenes/hero-alcala.png -o imagenes/hero-alcala-mobile.webp -f webp -q 80 resize 900"
 }
