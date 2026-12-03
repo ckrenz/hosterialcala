@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add the production sitemap URL here when the final domain is confirmed.
+Sitemap: https://hosterialcala.vercel.app/sitemap.xml
