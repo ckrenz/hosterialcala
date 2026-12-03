@@ -31,19 +31,22 @@
 @media(max-width:350px){.booking-form{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style id="hero-layout-fix">
-/* Keep the photograph, service highlights and booking form in normal document flow. */
-.hero{height:auto;min-height:clamp(340px,55vh,510px);min-height:clamp(340px,55svh,510px);overflow:hidden;isolation:isolate}
-.hero>img{inset:0}
-.hero-content{padding:36px 0}
-.hero h1{font-size:clamp(40px,4.5vw,66px);line-height:1.06;max-width:850px;text-wrap:balance}
-.hero-content .eyebrow{margin-bottom:14px}
-.hero-content>p:not(.eyebrow){font-size:17px;line-height:1.5;margin:18px 0 22px}
+/* Full-height opening photograph; service highlights remain below it in normal flow. */
+.hero{height:auto;min-height:max(500px,calc(100vh - 82px));min-height:max(500px,calc(100svh - 82px));overflow:hidden;isolation:isolate}
+.hero>img{inset:0;object-position:center center}
+.hero-content{padding:48px 0}
+.hero h1{font-size:clamp(44px,5.2vw,76px);line-height:1.06;max-width:900px;text-wrap:balance}
+.hero-content .eyebrow{margin-bottom:16px}
+.hero-content>p:not(.eyebrow){font-size:18px;line-height:1.5;margin:24px 0 28px}
+.booking-header{white-space:nowrap;flex-shrink:0}
 .facts-strip{background:var(--cream);border-bottom:1px solid var(--line)}
 .facts-strip .facts{position:static;width:min(1160px,calc(100% - 48px));margin:auto;padding:13px 0;background:transparent;grid-template-columns:repeat(4,minmax(0,1fr))}
 .facts-strip .facts span{padding:0 18px;text-align:center}
 .booking-section{background:var(--paper);padding:32px 0}
+@media(min-width:801px) and (max-width:1050px){.top{gap:18px}.top nav{gap:16px}}
 @media(max-width:800px){
-.hero{min-height:390px}
+.top{gap:12px}.brand{min-width:0}.booking-header{padding:10px 12px}
+.hero{min-height:max(490px,calc(100vh - 68px));min-height:max(490px,calc(100svh - 68px))}
 .hero-content{padding:36px 0}
 .hero h1{font-size:clamp(34px,8vw,49px);max-width:650px}
 .hero-content>p:not(.eyebrow){font-size:16px}
@@ -52,9 +55,10 @@
 .facts-strip .facts span:nth-child(-n+2){border-bottom:1px solid var(--line)}
 .booking-section{padding:28px 0}
 }
+@media(max-width:380px){.top{gap:8px;padding-inline:12px}.brand{gap:7px}.brand img{width:35px}.booking-header{font-size:11px;padding-inline:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head><body><header class="top"><a class="brand" href="#inicio"><img src="imagenes/logo.png" alt="Hostería Alcalá"><span>Hostería Alcalá<small>La Falda · Córdoba</small></span></a><nav><a href="#habitaciones">Habitaciones</a><a href="#servicios">Servicios</a><a href="#galeria">Fotos</a><a href="#ubicacion">Ubicación</a></nav><a data-contact-event="whatsapp_click" data-contact-location="header" class="btn btn-small" href="https://wa.me/5493548637117" target="_blank" rel="noopener noreferrer">Consultar</a></header><main id="inicio"><section class="hero"><img src="imagenes/hosteriam.jpg" alt="Parque y espacios de Hostería Alcalá en La Falda"><div class="shade"></div><div class="hero-content"><p class="eyebrow">HOSTERÍA FAMILIAR EN LA FALDA</p><h1>Hostería Alcalá: alojamiento con pileta en La Falda</h1><p>A pocas cuadras del centro de La Falda, un lugar familiar y tranquilo para disfrutar de las sierras.</p><div class="actions"><a class="btn" href="#consulta-estadia">Consultar disponibilidad</a><a class="btn ghost" href="#galeria">Ver la hostería</a></div></div></section>
+</head><body><header class="top"><a class="brand" href="#inicio"><img src="imagenes/logo.png" alt="Hostería Alcalá"><span>Hostería Alcalá<small>La Falda · Córdoba</small></span></a><nav><a href="#habitaciones">Habitaciones</a><a href="#servicios">Servicios</a><a href="#galeria">Fotos</a><a href="#ubicacion">Ubicación</a></nav><a class="btn btn-small booking-header" href="#consulta-estadia">Consultar fechas</a></header><main id="inicio"><section class="hero"><img src="imagenes/hosteriam.jpg" alt="Parque y espacios de Hostería Alcalá en La Falda"><div class="shade"></div><div class="hero-content"><p class="eyebrow">HOSTERÍA FAMILIAR EN LA FALDA</p><h1>Hostería Alcalá: alojamiento con pileta en La Falda</h1><p>A pocas cuadras del centro de La Falda, un lugar familiar y tranquilo para disfrutar de las sierras.</p><div class="actions"><a class="btn" href="#consulta-estadia">Consultar disponibilidad</a><a class="btn ghost" href="#galeria">Ver la hostería</a></div></div></section>
 <div class="facts-strip" aria-label="Servicios destacados"><div class="facts"><span><b>400 m</b> del centro</span><span><b>Pileta</b> y parque</span><span><b>Cochera</b> cubierta</span><span><b>WiFi</b> sin cargo</span></div></div>
 <section id="consulta-estadia" class="booking-section" aria-labelledby="booking-title">
 <div class="wrap booking-layout"><div class="booking-copy"><p class="eyebrow dark">CONSULTA DIRECTA</p><h2 id="booking-title">Consultá tu próxima estadía</h2><p>Elegí tus fechas y la cantidad de huéspedes. Te responderemos por WhatsApp con las opciones disponibles.</p></div>
