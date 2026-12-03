@@ -23,6 +23,6 @@
       "permanent": true
     }
   ],
-  "buildCommand": "npx --yes --package=sharp-cli@5.2.0 sharp -i imagenes/hero-alcala.png -o imagenes/hero-alcala.webp -f webp -q 82 && npx --yes --package=sharp-cli@5.2.0 sharp -i imagenes/hero-alcala.png -o imagenes/hero-alcala-mobile.webp -f webp -q 80 resize 900 && mkdir -p public && git ls-files -z | xargs -0 -r cp --parents -t public && cp imagenes/hero-alcala*.webp public/imagenes/ && rm -f public/vercel.json && rm -rf public/.github && wc -c public/imagenes/hero-alcala*.webp",
+  "buildCommand": "sh build-images.sh",
   "outputDirectory": "public"
 }
