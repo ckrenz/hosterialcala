@@ -30,7 +30,32 @@
 @media(max-width:900px){.booking-layout{grid-template-columns:1fr;gap:24px}.booking-section{scroll-margin-top:80px;padding:36px 0}.booking-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:350px){.booking-form{grid-template-columns:minmax(0,1fr)}}
 </style>
-</head><body><header class="top"><a class="brand" href="#inicio"><img src="imagenes/logo.png" alt="Hostería Alcalá"><span>Hostería Alcalá<small>La Falda · Córdoba</small></span></a><nav><a href="#habitaciones">Habitaciones</a><a href="#servicios">Servicios</a><a href="#galeria">Fotos</a><a href="#ubicacion">Ubicación</a></nav><a data-contact-event="whatsapp_click" data-contact-location="header" class="btn btn-small" href="https://wa.me/5493548637117" target="_blank" rel="noopener noreferrer">Consultar</a></header><main id="inicio"><section class="hero"><img src="imagenes/hosteriam.jpg" alt="Parque y espacios de Hostería Alcalá en La Falda"><div class="shade"></div><div class="hero-content"><p class="eyebrow">HOSTERÍA FAMILIAR EN LA FALDA</p><h1>Hostería Alcalá: alojamiento con pileta en La Falda</h1><p>A pocas cuadras del centro de La Falda, un lugar familiar y tranquilo para disfrutar de las sierras.</p><div class="actions"><a class="btn" href="#consulta-estadia">Consultar disponibilidad</a><a class="btn ghost" href="#galeria">Ver la hostería</a></div></div><div class="facts"><span><b>400 m</b> del centro</span><span><b>Pileta</b> y parque</span><span><b>Cochera</b> cubierta</span><span><b>WiFi</b> sin cargo</span></div></section>
+<style id="hero-layout-fix">
+/* Keep the photograph, service highlights and booking form in normal document flow. */
+.hero{height:auto;min-height:clamp(340px,55vh,510px);min-height:clamp(340px,55svh,510px);overflow:hidden;isolation:isolate}
+.hero>img{inset:0}
+.hero-content{padding:36px 0}
+.hero h1{font-size:clamp(40px,4.5vw,66px);line-height:1.06;max-width:850px;text-wrap:balance}
+.hero-content .eyebrow{margin-bottom:14px}
+.hero-content>p:not(.eyebrow){font-size:17px;line-height:1.5;margin:18px 0 22px}
+.facts-strip{background:var(--cream);border-bottom:1px solid var(--line)}
+.facts-strip .facts{position:static;width:min(1160px,calc(100% - 48px));margin:auto;padding:13px 0;background:transparent;grid-template-columns:repeat(4,minmax(0,1fr))}
+.facts-strip .facts span{padding:0 18px;text-align:center}
+.booking-section{background:var(--paper);padding:32px 0}
+@media(max-width:800px){
+.hero{min-height:390px}
+.hero-content{padding:36px 0}
+.hero h1{font-size:clamp(34px,8vw,49px);max-width:650px}
+.hero-content>p:not(.eyebrow){font-size:16px}
+.facts-strip .facts{width:calc(100% - 32px);grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:7px 0}
+.facts-strip .facts span{padding:8px 10px}
+.facts-strip .facts span:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.booking-section{padding:28px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head><body><header class="top"><a class="brand" href="#inicio"><img src="imagenes/logo.png" alt="Hostería Alcalá"><span>Hostería Alcalá<small>La Falda · Córdoba</small></span></a><nav><a href="#habitaciones">Habitaciones</a><a href="#servicios">Servicios</a><a href="#galeria">Fotos</a><a href="#ubicacion">Ubicación</a></nav><a data-contact-event="whatsapp_click" data-contact-location="header" class="btn btn-small" href="https://wa.me/5493548637117" target="_blank" rel="noopener noreferrer">Consultar</a></header><main id="inicio"><section class="hero"><img src="imagenes/hosteriam.jpg" alt="Parque y espacios de Hostería Alcalá en La Falda"><div class="shade"></div><div class="hero-content"><p class="eyebrow">HOSTERÍA FAMILIAR EN LA FALDA</p><h1>Hostería Alcalá: alojamiento con pileta en La Falda</h1><p>A pocas cuadras del centro de La Falda, un lugar familiar y tranquilo para disfrutar de las sierras.</p><div class="actions"><a class="btn" href="#consulta-estadia">Consultar disponibilidad</a><a class="btn ghost" href="#galeria">Ver la hostería</a></div></div></section>
+<div class="facts-strip" aria-label="Servicios destacados"><div class="facts"><span><b>400 m</b> del centro</span><span><b>Pileta</b> y parque</span><span><b>Cochera</b> cubierta</span><span><b>WiFi</b> sin cargo</span></div></div>
 <section id="consulta-estadia" class="booking-section" aria-labelledby="booking-title">
 <div class="wrap booking-layout"><div class="booking-copy"><p class="eyebrow dark">CONSULTA DIRECTA</p><h2 id="booking-title">Consultá tu próxima estadía</h2><p>Elegí tus fechas y la cantidad de huéspedes. Te responderemos por WhatsApp con las opciones disponibles.</p></div>
 <div><form id="booking-form" class="booking-form" hidden>
