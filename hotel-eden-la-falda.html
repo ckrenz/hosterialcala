@@ -1,0 +1,71 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visitar el Hotel Edén en La Falda | Hostería Alcalá</title><meta name="description" content="Una guía para conocer el histórico Hotel Edén y organizar un paseo cultural durante tu estadía en La Falda."><meta name="robots" content="index,follow"><link rel="canonical" href="https://hosterialcala.vercel.app/hotel-eden-la-falda.html"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><meta name="ga4-measurement-id" content="G-RK0LR1H88H"><meta property="og:title" content="Visitar el Hotel Edén en La Falda"><meta property="og:description" content="Una guía para conocer el histórico Hotel Edén y organizar un paseo cultural durante tu estadía en La Falda."><meta property="og:url" content="https://hosterialcala.vercel.app/hotel-eden-la-falda.html"><meta property="og:type" content="article"><meta property="og:image" content="https://hosterialcala.vercel.app/imagenes/descargar.webp"><style>.guide{max-width:820px;padding:56px 0}.guide h1{font-size:clamp(36px,6vw,60px);margin:18px 0}.guide h2{font-size:30px;margin:32px 0 12px}.guide p{margin:12px 0 20px}.guide a:not(.btn){text-decoration:underline;text-underline-offset:3px;color:var(--green)}.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.guide-grid article,.guide-cta{padding:24px;border:1px solid var(--line);background:var(--cream)}.guide-cta{margin:32px 0}.guide-cta img{width:100%;max-height:300px;object-fit:cover}.guide-cta small{display:block;margin:6px 0 15px}.guide li{margin:8px 0}.guide .btn{margin:8px 8px 8px 0}.guide-footer{padding:24px;background:var(--deep);color:white}.guide-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 24px;border-bottom:1px solid var(--line)}.guide-header .brand{margin:0}@media(max-width:480px){.guide-header{padding:12px}.guide-header .btn{padding:9px 12px}.guide{padding:32px 0}}</style></head><body><header class="guide-header"><a class="brand" href="/"><img src="/imagenes/logo.png" alt="Hostería Alcalá"><span>Hostería Alcalá<small>La Falda · Córdoba</small></span></a><a class="btn btn-small" href="/#consulta-estadia">Consultar fechas</a></header><main class="wrap guide"><p><a href="/">Inicio</a> / <a href="/que-hacer-en-la-falda.html">Guía turística</a></p><p class="eyebrow dark">Descubrí el Valle de Punilla</p><h1>Visitar el Hotel Edén en La Falda</h1><p>Una guía para conocer el histórico Hotel Edén y organizar un paseo cultural durante tu estadía en La Falda.</p><h2>Historia y patrimonio serrano</h2><p>El antiguo Hotel Edén recibió visitantes desde 1898 y está estrechamente ligado al desarrollo turístico de La Falda. Hoy es uno de sus edificios patrimoniales más conocidos y una alternativa a los paseos de naturaleza.</p><h2>Qué tener en cuenta</h2><p>Antes de ir, verificá qué recorridos se ofrecen, si requieren reserva y cuánto duran. No todas las modalidades de visita son igualmente adecuadas para niños pequeños. Para conocer el edificio con tranquilidad, conviene dedicarle una parte de la jornada.</p><h2>Cómo combinar el paseo</h2><p>Podés recorrer la avenida Edén, hacer una pausa para almorzar y conocer el museo durante la misma salida. Después, regresá a Hostería Alcalá para descansar. Es un plan que también puede resultar interesante cuando el clima no acompaña para estar en la pileta, siempre que las visitas estén habilitadas.</p><p>Información de referencia: <a href="https://www.turismolafalda.gob.ar/circuitoTuristicoDetalle/hotelEden" target="_blank" rel="noopener noreferrer">Turismo oficial de La Falda</a>. Consultá las condiciones vigentes antes de viajar.</p><aside class="guide-cta"><img src="/imagenes/descargar.webp" alt="Pileta de Hostería Alcalá en La Falda" loading="lazy"><small>Foto de Hostería Alcalá, no del atractivo turístico.</small><h2>Tu descanso en La Falda</h2><p>Conocé nuestras habitaciones, parque, pileta y servicios. Consultanos por disponibilidad para tu próxima escapada.</p><a class="btn" href="/#consulta-estadia">Consultar disponibilidad</a><a class="btn" data-contact-event="whatsapp_click" data-contact-location="tourism_guide" href="https://wa.me/5493548637117">WhatsApp</a></aside><h2>Más paseos para conocer</h2><ul><li><a href="/siete-cascadas-la-falda.html">Siete Cascadas en La Falda</a></li><li><a href="/hotel-eden-la-falda.html">Visitar el Hotel Edén en La Falda</a></li><li><a href="/dique-la-falda.html">Dique de La Falda y perilago</a></li><li><a href="/cerro-la-banderita.html">Trekking al Cerro La Banderita</a></li></ul></main><footer class="guide-footer"><p>Hostería Alcalá · Rosario 402 · La Falda, Córdoba</p><a href="/">Volver a la hostería</a></footer><script id="hosteria-analytics">
+(() => {
+  'use strict';
+  const id = document.querySelector('meta[name="ga4-measurement-id"]').content.trim();
+  // No valid measurement ID: no cookies, external scripts, or analytics events.
+  if (!/^G-[A-Z0-9]+$/.test(id)) return;
+  const key = 'alcala_analytics_consent_v1';
+  let choice = null;
+  try { choice = localStorage.getItem(key); } catch (_) {}
+  let started = false;
+  function start() {
+    if (started || choice !== 'granted') return;
+    started = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    gtag('consent', 'default', {analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    gtag('consent', 'update', {analytics_storage:'granted'});
+    gtag('js', new Date());
+    const page = new URL(location.href);
+    page.hash = '';
+    for (const k of [...page.searchParams.keys()]) {
+      if (!['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].includes(k)) page.searchParams.delete(k);
+    }
+    gtag('config', id, {allow_google_signals:false,allow_ad_personalization_signals:false,page_location:page.href});
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+    document.head.append(js);
+  }
+  const panel = document.createElement('section');
+  panel.setAttribute('aria-label','Preferencias de medición');
+  panel.style.cssText = 'position:fixed;bottom:72px;left:10px;right:10px;max-width:390px;z-index:1000;background:#fff;color:#243c32;padding:10px 12px;border:1px solid #c9d5cd;border-radius:8px;box-shadow:0 2px 12px #0002;font:13px/1.35 system-ui;box-sizing:border-box';
+  panel.innerHTML = '<p style="margin:0">¿Aceptás Google Analytics para medir visitas y clics de contacto? El sitio funciona igual si rechazás. <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Privacidad</a></p><div style="display:flex;gap:8px;margin-top:7px"><button type="button" data-choice="granted">Aceptar</button><button type="button" data-choice="denied">Rechazar</button></div>';
+  for (const b of panel.querySelectorAll('button')) b.style.cssText = 'padding:6px 12px;min-height:32px;border:1px solid #365447;border-radius:5px;background:#fff;color:#243c32;cursor:pointer;font:inherit';
+  function setChoice(value) {
+    choice = value;
+    try { localStorage.setItem(key,value); } catch (_) {}
+    if (value === 'granted') {
+      window['ga-disable-'+id] = false;
+      if (started) gtag('consent','update',{analytics_storage:'granted'});
+      else start();
+    } else if (started) {
+      gtag('consent','update',{analytics_storage:'denied'});
+      window['ga-disable-'+id] = true;
+    }
+    panel.hidden = true;
+  }
+  panel.addEventListener('click', e => {
+    const b = e.target.closest('[data-choice]');
+    if (b) setChoice(b.dataset.choice);
+  });
+  panel.hidden = choice === 'granted' || choice === 'denied';
+  document.body.append(panel);
+  const preferences = document.createElement('button');
+  preferences.type = 'button';
+  preferences.textContent = 'Preferencias de medición';
+  preferences.style.cssText = 'background:transparent;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;text-align:left';
+  preferences.addEventListener('click', () => { panel.hidden = false; panel.querySelector('button').focus(); });
+  document.querySelector('footer').append(preferences);
+  if (choice === 'granted') start();
+  document.addEventListener('alcala-booking-whatsapp', () => {
+    if (!started || choice !== 'granted') return;
+    gtag('event', 'whatsapp_click', {button_location:'booking_form',transport_type:'beacon'});
+  });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-contact-event]');
+    if (!a || !started || choice !== 'granted') return;
+    gtag('event', a.dataset.contactEvent, {button_location:a.dataset.contactLocation,transport_type:'beacon'});
+  });
+})();
+</script></body></html>
