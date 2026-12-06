@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hosterialcala.vercel.app/sitemap.xml
+Sitemap: https://hosterialcala.com.ar/sitemap.xml
