@@ -5,10 +5,32 @@
       "has": [
         {
           "type": "host",
+          "value": "hosterialcala.vercel.app"
+        }
+      ],
+      "destination": "https://hosterialcala.com.ar/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "hosterialcala.vercel.app"
+        }
+      ],
+      "destination": "https://hosterialcala.com.ar/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "alcalahosteria.vercel.app"
         }
       ],
-      "destination": "https://hosterialcala.vercel.app/",
+      "destination": "https://hosterialcala.com.ar/",
       "permanent": true
     },
     {
@@ -19,7 +41,7 @@
           "value": "alcalahosteria.vercel.app"
         }
       ],
-      "destination": "https://hosterialcala.vercel.app/:path*",
+      "destination": "https://hosterialcala.com.ar/:path*",
       "permanent": true
     }
   ],
