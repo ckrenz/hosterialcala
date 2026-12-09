@@ -19,7 +19,7 @@
     const page = new URL(location.href);
     page.hash = '';
     for (const k of [...page.searchParams.keys()]) {
-      if (!['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].includes(k)) page.searchParams.delete(k);
+      if (!['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid','gad_source','gad_campaignid'].includes(k)) page.searchParams.delete(k);
     }
     gtag('config', id, {allow_google_signals:false,allow_ad_personalization_signals:false,page_location:page.href});
     const js = document.createElement('script');
